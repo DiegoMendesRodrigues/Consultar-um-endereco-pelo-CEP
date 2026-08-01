@@ -3,6 +3,8 @@
 ## Descrição
 Consultar as infomações de um endereço, através de um CEP, utilizando o serviço na web ViaCEP.
 
+![Consultar um endereço pelo CEP](Captura_de_Tela_Consultar_um_endereco_pelo_CEP.png)
+
 
 ## Tecnologias
 
