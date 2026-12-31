@@ -8,7 +8,7 @@ Consultar as infomações de um endereço, através de um CEP, utilizando o serv
 
 ## Tecnologias
 
-- C# 
+- C#
 - Windows Forms
 - [Newtonsoft.Json](https://www.newtonsoft.com/json)
 - [ViaCEP](https://viacep.com.br/)
